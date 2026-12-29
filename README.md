@@ -62,15 +62,15 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/SHASHANK4623/SHASHANK4623/output/github-contribution-grid-snake-dark.svg"
+      srcset="https://raw.githubusercontent.com/shashank-y-sde/shashank-y-sde/output/github-contribution-grid-snake-dark.svg"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/SHASHANK4623/SHASHANK4623/output/github-contribution-grid-snake.svg"
+      srcset="https://raw.githubusercontent.com/shashank-y-sde/shashank-y-sde/output/github-contribution-grid-snake.svg"
     />
     <img
       alt="GitHub Contribution Snake Animation"
-      src="https://raw.githubusercontent.com/SHASHANK4623/SHASHANK4623/output/github-contribution-grid-snake.svg"
+      src="https://raw.githubusercontent.com/shashank-y-sde/shashank-y-sde/output/github-contribution-grid-snake.svg"
       width="100%"
     />
   </picture>
@@ -81,28 +81,28 @@
 
 <p align="center">
       <img
-        src="https://streak-stats.demolab.com?user=SHASHANK4623&theme=tokyonight&hide_border=true"
+        src="https://streak-stats.demolab.com?user=shashank-y-sde&theme=tokyonight&hide_border=true"
         alt="GitHub Streak"
       />
     </p>
 
   <p align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SHASHANK4623&theme=tokyonight"
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shashank-y-sde&theme=tokyonight"
         alt="Shashank's GitHub Stats"
       />
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SHASHANK4623&theme=tokyonight"
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shashank-y-sde&theme=tokyonight"
         alt="Top Languages"
       />
     </p>
 
   <p align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SHASHANK4623&theme=tokyonight"
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shashank-y-sde&theme=tokyonight"
         alt="Profile Details"
       />
     </p>
 
   <p align="center">
-   <img src="https://github-readme-activity-graph.vercel.app/graph?username=SHASHANK4623&theme=react-dark&line=38bdf8&point=ffffff&area=true&hide_border=true"width="100%" alt="GitHub Contribution Graph"/>
+   <img src="https://github-readme-activity-graph.vercel.app/graph?username=shashank-y-sde&theme=react-dark&line=38bdf8&point=ffffff&area=true&hide_border=true"width="100%" alt="GitHub Contribution Graph"/>
     </p>
 
 
@@ -121,7 +121,7 @@
 
 <p align="center">
   <img
-    src="https://komarev.com/ghpvc/?username=SHASHANK4623&label=Profile%20Views&color=0e75b6&style=flat-square"
+    src="https://komarev.com/ghpvc/?username=shashank-y-sde&label=Profile%20Views&color=0e75b6&style=flat-square"
     alt="Profile Views"
   />
 </p>
